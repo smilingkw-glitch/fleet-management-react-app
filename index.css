@@ -1,0 +1,11 @@
+/* Minimal global styles */
+html, body, #root {
+  height: 100%;
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f5f7fa;
+}
+
+.container {
+  padding: 16px;
+}
